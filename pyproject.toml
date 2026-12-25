@@ -1,0 +1,35 @@
+[project]
+name = "llm-price-audit"
+version = "0.1.0"
+description = "Check open LLM price tables against published prices and against the bill."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "hrmasss" }]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25.0",
+    "httpx>=0.29.0",
+    "openai>=3.76.1",
+]
+
+[project.scripts]
+llm-price-audit = "llm_price_audit.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
