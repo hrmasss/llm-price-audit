@@ -168,7 +168,8 @@ def anthropic_bill(admin, start: datetime, end: datetime, models: set[str]) -> t
     lines: dict[tuple, dict] = {}
 
     def line(group: dict, component: str) -> dict:
-        key = ("anthropic", run_model(group["model"], models), _anthropic_tier(group), component)
+        model = run_model(group["model"] or "-", models)  # some fee rows have no model
+        key = ("anthropic", model, _anthropic_tier(group), component)
         return lines.setdefault(key, {"units": 0, "usd": Decimal(0)})
 
     for row in cost_rows:
@@ -307,7 +308,7 @@ def openai_bill(admin, start: datetime, end: datetime, tiers: dict[str, str]) ->
     lines: dict[tuple, dict] = {}
     for row in rows:
         model = run_model(row.get("model") or "", set(tiers))
-        component = OPENAI_TOKEN_TYPES.get(row.get("token_type"), row["line_item"])
+        component = OPENAI_TOKEN_TYPES.get(row.get("token_type")) or row["line_item"] or "unnamed"
         key = ("openai", model or "-", tiers.get(model, "-"), component)
         line = lines.setdefault(key, {"units": 0, "usd": Decimal(0)})
         line["usd"] += Decimal(str(row["amount"]["value"]))

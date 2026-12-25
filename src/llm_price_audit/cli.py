@@ -191,7 +191,7 @@ def cmd_settle(args) -> None:
         case = cases[case_id]
         done = COLLECT[case.provider](clients[case.provider][0], case, batch_id)
         if done is None:
-            print(f"{case_id}: batch {batch_id} is still running")
+            print(f"{case_id}: batch {batch_id} has no results yet")
         else:
             record["calls"] += done
             del record["batches"][case_id]
@@ -222,5 +222,5 @@ def cmd_settle(args) -> None:
     for source, counts in record["summary"].items():
         print(f"{source}: {counts}")
     if record["batches"]:
-        print("Some batches are still running. Run settle again later.")
+        print("Some batches have no results yet. Run settle again later.")
     print(f"updated {args.record} and {TABLE}")

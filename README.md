@@ -136,6 +136,8 @@ dollar comparison for that line means nothing.
   expected line with no charge. Match them by eye.
 - A billed amount is what was charged. If the account has a discount, every
   line will differ by that discount.
+- A billed line within 0.5% of the expected cost counts as the same. Providers
+  round, and how OpenAI rounds very small amounts is not documented.
 - Cost reports lag. Anthropic says its data usually arrives within 4 hours and
   can take 24. Run `settle` again if units do not match yet.
 - Use one run per OpenAI project per UTC day. The OpenAI report is daily, so

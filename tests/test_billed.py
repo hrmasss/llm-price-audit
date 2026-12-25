@@ -143,8 +143,8 @@ def test_anthropic_bill_reads_cents_tiers_and_units():
         {"group": group(service_tier="batch", cost_type="tokens", token_type="output_tokens"),
          "cost": {"amount": "0.002500"}},
         {"group": group(cost_type="web_search", token_type=None), "cost": {"amount": "1.000000"}},
-        {"group": group(cost_type="code_execution", token_type=None),
-         "cost": {"amount": "0.000000"}},
+        {"group": group(model=None, cost_type="code_execution", token_type=None),
+         "cost": {"amount": "0.500000"}},
     ]  # fmt: skip
     usage = [
         {"group": group(), "usage": {"uncached_input_tokens": 1000,
@@ -177,6 +177,7 @@ def test_anthropic_bill_reads_cents_tiers_and_units():
         (*haiku, "standard", "input"): {"units": 1000, "usd": D("0.0001")},
         (*haiku, "batch", "output"): {"units": 100, "usd": D("0.000025")},
         (*haiku, "standard", "web_search"): {"units": 1, "usd": D("0.01")},
+        ("anthropic", "-", "standard", "code_execution"): {"units": 0, "usd": D("0.005")},
     }
     assert len(raw["cost"]) == 4
 
