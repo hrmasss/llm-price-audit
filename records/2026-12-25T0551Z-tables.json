@@ -1,0 +1,449 @@
+{
+ "kind": "tables",
+ "date": "2026-12-25",
+ "published_retrieved": "2026-12-25",
+ "sources": {
+  "litellm": "https://raw.githubusercontent.com/BerriAI/litellm/3812dbc0776a3e6e4a187c38eaaa90276f8317c4/model_prices_and_context_window.json",
+  "genai-prices": "https://raw.githubusercontent.com/pydantic/genai-prices/8ab48c28698bb6335d50b02bd9766f2149d1d9cc/prices/new_data/v3/data.json",
+  "langfuse": "https://raw.githubusercontent.com/langfuse/langfuse/ffb6e8ebeb62a3b9f309b8e4d9765d255e7130d4/worker/src/constants/default-model-prices.json",
+  "models.dev": "https://models.dev/api.json"
+ },
+ "rows": [
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard short input",
+   "published": "0.1",
+   "litellm": "0.1",
+   "genai-prices": "0.1",
+   "langfuse": "0.1",
+   "models.dev": "0.1"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard short output",
+   "published": "0.5",
+   "litellm": "0.5",
+   "genai-prices": "0.5",
+   "langfuse": "0.5",
+   "models.dev": "0.5"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard short cache_write_short",
+   "published": "0.125",
+   "litellm": "0.125",
+   "genai-prices": "0.125",
+   "langfuse": "0.125",
+   "models.dev": "0.125"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard short cache_read",
+   "published": "0.01",
+   "litellm": "0.01",
+   "genai-prices": "0.01",
+   "langfuse": "0.01",
+   "models.dev": "0.01"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard short cache_write_long",
+   "published": "0.2",
+   "litellm": "0.2",
+   "genai-prices": "0.2",
+   "langfuse": "0.2",
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard long input",
+   "published": "0.5",
+   "litellm": "0.5",
+   "genai-prices": "0.5",
+   "langfuse": "0.5",
+   "models.dev": "0.5"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard long output",
+   "published": "2.5",
+   "litellm": "2.5",
+   "genai-prices": "2.5",
+   "langfuse": "2.5",
+   "models.dev": "2.5"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard long cache_write_short",
+   "published": "0.625",
+   "litellm": "0.625",
+   "genai-prices": "0.625",
+   "langfuse": "0.625",
+   "models.dev": "0.625"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard long cache_read",
+   "published": "0.05",
+   "litellm": "0.05",
+   "genai-prices": "0.05",
+   "langfuse": "0.05",
+   "models.dev": "0.05"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 batch short input",
+   "published": "0.05",
+   "litellm": "0.05",
+   "genai-prices": "0.05",
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 batch short output",
+   "published": "0.25",
+   "litellm": "0.25",
+   "genai-prices": "0.25",
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 batch short cache_write_short",
+   "published": "0.0625",
+   "litellm": "0.0625",
+   "genai-prices": "0.0625",
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-sonnet-5-6 standard short input",
+   "published": "2",
+   "litellm": "2",
+   "genai-prices": "2",
+   "langfuse": "2",
+   "models.dev": "2"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-sonnet-5-6 standard short output",
+   "published": "10",
+   "litellm": "10",
+   "genai-prices": "10",
+   "langfuse": "10",
+   "models.dev": "10"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-sonnet-5-6 standard short cache_write_short",
+   "published": "2.5",
+   "litellm": "2.5",
+   "genai-prices": "2.5",
+   "langfuse": "2.5",
+   "models.dev": "2.5"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-sonnet-5-6 standard short cache_read",
+   "published": "0.1",
+   "litellm": "0.1",
+   "genai-prices": "0.1",
+   "langfuse": "0.1",
+   "models.dev": "0.1"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-fable-5-2 standard short input",
+   "published": "8",
+   "litellm": "8",
+   "genai-prices": "8",
+   "langfuse": "8",
+   "models.dev": "8"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-fable-5-2 standard short output",
+   "published": "40",
+   "litellm": "40",
+   "genai-prices": "40",
+   "langfuse": "40",
+   "models.dev": "40"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-fable-5-2 standard short cache_write_short",
+   "published": "10",
+   "litellm": "10",
+   "genai-prices": "10",
+   "langfuse": "10",
+   "models.dev": "10"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-fable-5-2 standard short cache_read",
+   "published": "0.2",
+   "litellm": "0.2",
+   "genai-prices": "0.2",
+   "langfuse": "0.2",
+   "models.dev": "0.2"
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 geo_us short input",
+   "published": "0.11",
+   "litellm": "0.11",
+   "genai-prices": null,
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 geo_us short output",
+   "published": "0.55",
+   "litellm": "0.55",
+   "genai-prices": null,
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-opus-5-5 fast short input",
+   "published": "8",
+   "litellm": "8",
+   "genai-prices": "8",
+   "langfuse": "8",
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-opus-5-5 fast short output",
+   "published": "40",
+   "litellm": "40",
+   "genai-prices": "40",
+   "langfuse": "40",
+   "models.dev": null
+  },
+  {
+   "provider": "anthropic",
+   "line": "claude-haiku-5-5 standard short web_search",
+   "published": "10",
+   "litellm": "10",
+   "genai-prices": "10",
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6-luna standard short input",
+   "published": "0.1",
+   "litellm": "0.1",
+   "genai-prices": "0.1",
+   "langfuse": "0.1",
+   "models.dev": "0.1"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6-luna standard short output",
+   "published": "0.5",
+   "litellm": "0.5",
+   "genai-prices": "0.5",
+   "langfuse": "0.5",
+   "models.dev": "0.5"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6-luna standard short cache_write_short",
+   "published": "0.125",
+   "litellm": "0.125",
+   "genai-prices": "0.125",
+   "langfuse": "0.125",
+   "models.dev": "0.125"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6-luna standard short cache_read",
+   "published": "0.01",
+   "litellm": "0.01",
+   "genai-prices": "0.01",
+   "langfuse": "0.01",
+   "models.dev": "0.01"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6-luna standard short cache_write_long",
+   "published": "0.25",
+   "litellm": "0.25",
+   "genai-prices": null,
+   "langfuse": "0.25",
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6.1-terra standard short input",
+   "published": "1",
+   "litellm": "1",
+   "genai-prices": "1",
+   "langfuse": "1",
+   "models.dev": "1"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6.1-terra standard short output",
+   "published": "5",
+   "litellm": "5",
+   "genai-prices": "5",
+   "langfuse": "5",
+   "models.dev": "5"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6.1-terra standard short cache_write_short",
+   "published": "1.25",
+   "litellm": "1.25",
+   "genai-prices": "1.25",
+   "langfuse": "1.25",
+   "models.dev": "1.25"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6.1-terra standard short cache_read",
+   "published": "0.05",
+   "litellm": "0.05",
+   "genai-prices": "0.05",
+   "langfuse": "0.05",
+   "models.dev": "0.05"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-5.6-luna standard long input",
+   "published": "0.4",
+   "litellm": "0.4",
+   "genai-prices": "0.4",
+   "langfuse": "0.4",
+   "models.dev": "0.4"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-5.6-luna standard long output",
+   "published": "1.8",
+   "litellm": "1.8",
+   "genai-prices": "1.8",
+   "langfuse": "1.8",
+   "models.dev": "1.8"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-5.4-nano batch short input",
+   "published": "0.1",
+   "litellm": "0.1",
+   "genai-prices": "0.1",
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-5.4-nano batch short output",
+   "published": "0.625",
+   "litellm": "0.625",
+   "genai-prices": "0.625",
+   "langfuse": null,
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-5.4-mini flex short input",
+   "published": "0.375",
+   "litellm": "0.375",
+   "genai-prices": "0.375",
+   "langfuse": "0.375",
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-5.4-mini flex short output",
+   "published": "2.25",
+   "litellm": "2.25",
+   "genai-prices": "2.25",
+   "langfuse": "2.25",
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-4.1-mini priority short input",
+   "published": "0.7",
+   "litellm": "0.7",
+   "genai-prices": "0.7",
+   "langfuse": "0.7",
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-4.1-mini priority short output",
+   "published": "2.8",
+   "litellm": "2.8",
+   "genai-prices": "2.8",
+   "langfuse": "2.8",
+   "models.dev": null
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-4o-mini standard short input",
+   "published": "0.15",
+   "litellm": "0.15",
+   "genai-prices": "0.15",
+   "langfuse": "0.15",
+   "models.dev": "0.15"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-4o-mini standard short output",
+   "published": "0.6",
+   "litellm": "0.6",
+   "genai-prices": "0.6",
+   "langfuse": "0.6",
+   "models.dev": "0.6"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-4o-mini standard short cache_read",
+   "published": "0.075",
+   "litellm": "0.075",
+   "genai-prices": "0.075",
+   "langfuse": "0.075",
+   "models.dev": "0.075"
+  },
+  {
+   "provider": "openai",
+   "line": "gpt-6-luna standard short web_search",
+   "published": "10",
+   "litellm": "10",
+   "genai-prices": "10",
+   "langfuse": null,
+   "models.dev": null
+  }
+ ],
+ "summary": {
+  "litellm": {
+   "same": 46,
+   "differs": 0,
+   "absent": 0
+  },
+  "genai-prices": {
+   "same": 43,
+   "differs": 0,
+   "absent": 3
+  },
+  "langfuse": {
+   "same": 37,
+   "differs": 0,
+   "absent": 9
+  },
+  "models.dev": {
+   "same": 29,
+   "differs": 0,
+   "absent": 17
+  }
+ }
+}
